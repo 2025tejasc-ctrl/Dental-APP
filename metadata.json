@@ -1,0 +1,5 @@
+{
+  "name": "Dentivision AI",
+  "description": "Advanced AI Dental and Behavioral Vision System for clinical and emotional patient assessment.",
+  "requestFramePermissions": ["camera"]
+}
